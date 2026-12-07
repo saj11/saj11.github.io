@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Resume
-subtitle: This is the most important that I have done in four years of University now.
+subtitle: Sr Software Engineer with 7 years of experience.
 ---
 
 ![Resume](/img/Resume.png)

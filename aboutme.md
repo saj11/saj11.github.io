@@ -1,16 +1,16 @@
 ---
 layout: page
-title: About me
-subtitle: Why you'd want to go on a date with me
+title: Career tech stack
 ---
 
-My name is Joseph Salazar. I have the following qualities:
-
-- I rock a great mustache
-- I'm extremely loyal to my family
-
-What else do you need?
-
-### my history
-
-To be honest, I'm having some trouble remembering right now, so why don't you just watch [my movie](http://en.wikipedia.org/wiki/The_Princess_Bride_%28film%29) and it will answer **all** your questions.
+- IA: Copilot
+- Mobile: Swift (SwiftUI \| UIKit - Core Data \| SwiftData - Combine \| Async/Await )
+- Backend: Node.js - Typescript (TS) - Python (Django) - C#
+- Frontend: Vanilla - React
+- Test Automation: Playwright
+- CI/CD: Jenkins - Bitrise - Bamboo - Docker - Jfrog - Grafana - Prometheus - Datadog - Splunk
+- Low level: C++, C, Bash
+- Design: Figma - Design Thinking
+- Agile: SAFe (Scaled Agile Framework) - Scrum - Kanban - Lean
+- Blockchain: Hyperledger Fabric - Hyperledger Iroha - Hyperledger Indy
+- IoT: Arduino
